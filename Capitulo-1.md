@@ -6,5 +6,7 @@ configuarion del tipo de conexion de red de una maquina virtual:
 y no paso nada.
 otra vez el mismo grafico
 
-![](image/VM_Networkselection)
+![](image/VM_Netwokrselection)
+y ahora
+
 
